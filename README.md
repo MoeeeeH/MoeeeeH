@@ -8,13 +8,13 @@
 
 ###
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=MoeeeeH&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=true" height="150" alt="languages graph"  />
-</div>
+<img align="right" height="150" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXd0ODliZmg1eDFwaXJ1dzM3djd1cmh2eWFuZGc0cWkzN3RuMGNoaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/WRoLGgwE4xTQYTxyJg/giphy.gif"  />
 
 ###
 
-<img align="right" height="150" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXd0ODliZmg1eDFwaXJ1dzM3djd1cmh2eWFuZGc0cWkzN3RuMGNoaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/WRoLGgwE4xTQYTxyJg/giphy.gif"  />
+<div align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=MoeeeeH&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=true" height="100" alt="languages graph"  />
+</div>
 
 ###
 
@@ -84,20 +84,6 @@
 
 ###
 
-<div align="center" style="width: 100%">
-  <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@MoeeeeH/0">
-    <img style="width: 100%" src="https://github-readme-medium-recent-article.vercel.app/medium/@MoeeeeH/0" alt="Medium post 1"  />
-  </a>
-  <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@MoeeeeH/1">
-    <img style="width: 100%" src="https://github-readme-medium-recent-article.vercel.app/medium/@MoeeeeH/1" alt="Medium post 2"  />
-  </a>
-  <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@MoeeeeH/2">
-    <img style="width: 100%" src="https://github-readme-medium-recent-article.vercel.app/medium/@MoeeeeH/2" alt="Medium post 3"  />
-  </a>
-</div>
-
-###
-
 <br clear="both">
 
 <picture>
@@ -105,5 +91,11 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MoeeeeH/MoeeeeH/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/MoeeeeH/MoeeeeH/output/pacman-contribution-graph.svg">
 </picture>
+
+###
+
+<div>
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
+</div>
 
 ###
